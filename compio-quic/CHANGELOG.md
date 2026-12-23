@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.0-beta.3](https://github.com/compio-rs/compio/compare/compio-quic-v0.9.0-beta.2...compio-quic-v0.9.0-beta.3) - 2026-12-23
+
+### Added
+
+- *(quic)* [**breaking**] update h3 to 0.0.9, h3-datagram to 0.0.3 ([#1234](https://github.com/compio-rs/compio/pull/1234))
+- *(ws,quic,tls)* [**breaking**] remove deprecated ring ([#1185](https://github.com/compio-rs/compio/pull/1185))
+
+### Changed
+
+- [**breaking**] blocking pool ([#1201](https://github.com/compio-rs/compio/pull/1201))
+
+### Fixed
+
+- *(quic)* skip truncated datagrams ([#1244](https://github.com/compio-rs/compio/pull/1244))
+- *(quic)* poll driver sources in a fixed order ([#1218](https://github.com/compio-rs/compio/pull/1218))
+- *(quic)* dropping `closed()` no longer cancels the connection ([#1220](https://github.com/compio-rs/compio/pull/1220))
+- *(quic)* read time from the runtime's clock ([#1221](https://github.com/compio-rs/compio/pull/1221))
+- *(tls,quic,ws)* ignore deprecated warnings from rustls ([#1182](https://github.com/compio-rs/compio/pull/1182))
+
 ## 0.9.0-beta.2 - 2026-11-29
 
 ### Added
